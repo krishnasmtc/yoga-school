@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "title": "Morning Yoga For Weight Loss",
+    "duration": "1hr",
+    "price": 15,
+    "description": "Start your day on the right note with our Yoga for Weight Loss program!",
+    "img": "/img/yoga-1.jpg",
+    "video": "/video/video-1.mp4",
+    "banner": "/img/about-two.jpg",
+    "days": "Mon to Sat",
+    "time": "06:30 AM - 07:25 AM",
+     "asanas": [
+      "Eka Pada Rajakapotasana (One-Legged King Pigeon Pose)",
+      "Utthita Parsvakonasana (Extended Side Angle Pose)",
+      "Bakasana (Crow Pose)"
+     ]
+  },
+  {
+    "id": 2,
+    "title": "Face Yoga",
+    "duration": "1hr",
+    "price": 8,
+    "description": "Tone and strengthen your facial muscles and improve circulation.",
+    "img": "/img/yoga-2.jpg",
+    "video": "/video/video-2.mp4",
+    "banner": "/img/about-two.jpg",
+    "days": "Mon to Sat",
+    "time": "06:30 AM - 07:25 AM",
+     "asanas": [
+      "Eka Pada Rajakapotasana (One-Legged King Pigeon Pose)",
+      "Utthita Parsvakonasana (Extended Side Angle Pose)",
+      "Bakasana (Crow Pose)"
+     ]
+  },
+   {
+    "id": 3,
+    "title": "Dance Cardio (Yoga Dance)",
+    "duration": "1hr",
+    "price": 19,
+    "description": "Tone and strengthen your facial muscles and improve circulation.",
+    "img": "/img/yoga-3.jpg",
+    "video": "/video/video-2.mp4",
+    "banner": "/img/about-two.jpg",
+    "days": "Mon to Sat",
+    "time": "06:30 AM - 07:25 AM",
+     "asanas": [
+      "Eka Pada Rajakapotasana (One-Legged King Pigeon Pose)",
+      "Utthita Parsvakonasana (Extended Side Angle Pose)",
+      "Bakasana (Crow Pose)"
+     ]
+  },
+   {
+    "id": 4,
+    "title": "Slimming Yoga Evening",
+    "duration": "1hr",
+    "price": 19,
+    "description": "Tone and strengthen your facial muscles and improve circulation.",
+    "img": "/img/yoga-4.jpg",
+    "video": "/video/video-2.mp4",
+    "banner": "/img/about-two.jpg",
+    "days": "Mon to Sat",
+    "time": "06:30 AM - 07:25 AM",
+     "asanas": [
+      "Eka Pada Rajakapotasana (One-Legged King Pigeon Pose)",
+      "Utthita Parsvakonasana (Extended Side Angle Pose)",
+      "Bakasana (Crow Pose)"
+     ]
+  },
+    {
+    "id": 5,
+    "title": "Mind Relaxing Meditation",
+    "duration": "1hr",
+    "price": 19,
+    "description": "Tone and strengthen your facial muscles and improve circulation.",
+    "img": "/img/blog-5.jpg",
+    "video": "/video/video-2.mp4",
+    "banner": "/img/about-two.jpg",
+    "days": "Mon to Sat",
+    "time": "06:30 AM - 07:25 AM",
+     "asanas": [
+      "Eka Pada Rajakapotasana (One-Legged King Pigeon Pose)",
+      "Utthita Parsvakonasana (Extended Side Angle Pose)",
+      "Bakasana (Crow Pose)"
+     ]
+  },
+    {
+    "id": 6,
+    "title": "Kids Yoga",
+    "duration": "1hr",
+    "price": 19,
+    "description": "Tone and strengthen your facial muscles and improve circulation.",
+    "img": "/img/kid.png",
+    "video": "/video/video-1.mp4",
+    "banner": "/img/about-two.jpg",
+    "days": "Mon to Sat",
+    "time": "06:30 AM - 07:25 AM",
+     "asanas": [
+      "Eka Pada Rajakapotasana (One-Legged King Pigeon Pose)",
+      "Utthita Parsvakonasana (Extended Side Angle Pose)",
+      "Bakasana (Crow Pose)"
+     ]
+  }    
+]
